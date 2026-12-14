@@ -9,8 +9,7 @@ I'm a **Computer Engineering** student in my fourth year at [ESPOL](https://www.
 - 🌱 I'm currently learning...
   - Artificial Intelligence & Machine Learning
   - Data analysis with Python
-- 👯 I'm looking forward to collaborating on open source projects
-- 💬 Ask me about Java, Python, C or Linux, I'm happy to help
+- 💬 Ask me about Java, Python, Linux, I'm happy to help
 - ⚡ Outside tech, I enjoy learning new things and taking on new challenges
 - 📫 Reach out to me at: [naporras@espol.edu.ec](mailto:naporras@espol.edu.ec)
 
